@@ -1,0 +1,26 @@
+body{
+    font-family: Arial, sans-serif;
+    margin:40px;
+}
+
+.product,
+.cart-item{
+    border:1px solid black;
+    padding:10px;
+    margin-bottom:10px;
+}
+
+button{
+    padding:8px 15px;
+    cursor:pointer;
+    margin-top:5px;
+    color: white;
+}
+.product button{
+    background-color: green;
+    border: none;
+}
+.cart-item button{
+    background-color: darkred;
+    border: none;
+}
